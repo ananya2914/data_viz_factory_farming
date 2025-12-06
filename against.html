@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Against Factory Farming</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/against.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="panel panel--hero">
+      <div class="hero-stack">
+        <img
+          src="images/happy_animals.jpg"
+          alt="Happy animals"
+          class="hero-img hero-img--happy"
+          id="happyImg"
+        />
+        <img
+          src="images/horror_animals.jpg"
+          alt="Animals crowded in a factory farm"
+          class="hero-img hero-img--horror"
+          id="horrorImg"
+        />
+        <div class="hero-overlay">
+          <h1>The Hidden Reality.</h1>
+          <p>Scroll to peel back the idyllic image of farming and see what life is really like for most animals.</p>
+          <span class="scroll-hint">Scroll ↓</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- KILLING CLOCK -->
+    <section id="killing-clock" class="panel panel--clock">
+      <div class="clock-container">
+        <div class="clock-title">The Killing Clock</div>
+        <div class="clock-subtitle">Factory farming deaths in real time</div>
+        <div class="clock-label">Animals killed since you opened this page</div>
+        <div id="death-count" class="clock-counter">0</div>
+        <div class="clock-units">lives lost (approx.)</div>
+        <div class="elapsed-wrapper">
+          Time since this clock started:
+          <span id="elapsed-seconds" class="elapsed-value">0 seconds</span>
+        </div>
+        <svg id="daily-viz" height="120"></svg>
+        <div class="clock-caption">
+          Based on FAOSTAT data, around
+          <strong>61.6 billion land animals</strong> were killed in 2023 -
+          roughly <strong>1,950 animals every second</strong>. The clock never stops.
+        </div>
+      </div>
+    </section>
+
+    <!-- STATISTIC + PICTOGRAM -->
+    <section id="stats" class="panel panel--stats">
+      <div class="stats-sticky" id="statsSticky">
+        <div class="card card--front" id="statFront">
+          <h2>Did you know?</h2>
+          <p class="lead">
+            <strong>75 of every 100 cows</strong> alive today are kept in
+            <span class="accent">factory farms</span>.
+          </p>
+          <p>
+            That's roughly <span class="accent">1.1&nbsp;billion cows</span> worldwide in
+            crowded sheds, standing on concrete, often never seeing grass or feeling the sun.
+          </p>
+          <p class="source">
+            <a href="https://www.sentienceinstitute.org/us-factory-farming-estimates" target="_blank" rel="noopener">
+              Source: Sentience Institute
+            </a>
+          </p>
+        </div>
+        <div class="card card--back" id="statBack">
+          <header class="card-header">
+            <h2>Visualizing the Scale</h2>
+            <p>
+              Each icon below represents 1% of cows. <span class="accent">Red cows</span> are in factory farms. 
+            </p>
+          </header>
+          <div id="cowPictogram" class="pictogram"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAGE RINGS RADIAL CHART -->
+    <section id="cage" class="panel panel--cage">
+      <div class="cage-container">
+        <header class="cage-header">
+          <h2 class="cage-title">
+            Trapped in the <span class="accent">Factory Farm</span>
+          </h2>
+          <p class="cage-subtitle">
+            Each ring shows how many living, feeling animals spend their lives in factory farms instead of open fields.          </p>
+        </header>
+        <svg id="cage-viz" height="520"></svg>
+        <p class="cage-caption">
+          Estimates based on global data from the
+          <a href="https://sentienceinstitute.org/global-animal-farming-estimates" target="_blank" rel="noopener">
+            Sentience Institute
+          </a>.
+          For many species, almost every animal you see in a supermarket
+          spent their life in a factory farm.
+        </p>
+      </div>
+    </section>
+
+    <!-- FOLLOW-UP SECTION -->
+    <section class="panel panel--following">
+      <div class="following-inner">
+        <h2>Add more sections here.</h2>
+        <p>
+          Add more sections here.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="js/against.js"></script>
+</body>
+</html>
