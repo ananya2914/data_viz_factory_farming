@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Essential Role of Animal Farming | D3 Story</title>
+  <link rel="stylesheet" href="css/for.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-left">
+      <a href="index.html" class="nav-link">Home</a>
+    </div>
+    <div class="nav-links">
+      <a href="against.html" class="nav-link">Against Case →</a>
+    </div>
+  </nav>
+
+  <!-- Title Section -->
+  <section class="title-section">
+    <div class="title-content">
+      <h1 class="story-title">Welcome to the World of<br>Animal Factory Farming</h1>
+      <p class="story-subtitle">Explore interactive data visualizations revealing how industrial agriculture feeds billions, transforms global food systems, and drives economic growth across continents</p>
+      <div class="hero-scroll">
+        <span class="mouse">
+          <span class="wheel"></span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar"></div>
+  </div>
+
+    <!-- Global Meat Production Context -->
+    <section class="section with-divider scrolly-stage" id="section-global" data-scrolly="global" data-scrolly-end="220%">
+      <div class="scrolly-heading">Global Meat Production</div>
+      <div class="section-grid">
+        <div class="section-text">
+          <h2>Global Meat Production Has Skyrocketed</h2>
+          <p class="body">Over the past two decades, global meat production has surged to unprecedented levels. Modern farming techniques and industrial-scale operations have enabled countries to produce millions of tonnes of meat annually, fundamentally reshaping how we feed the planet.</p>
+          <div class="metrics">
+            <div class="metric">
+              <div class="metric-value">340M+</div>
+              <div class="metric-label">Tonnes produced globally</div>
+            </div>
+            <div class="metric">
+              <div class="metric-value">200+</div>
+              <div class="metric-label">Countries producing</div>
+            </div>
+          </div>
+        </div>
+        <div class="media-card">
+          <img src="images/meat.jpg" alt="Global meat production">
+        </div>
+      </div>
+    </section>
+    <!-- World Map Visualization -->
+    <section class="map-section scrolly-stage" data-scrolly="map" data-scrolly-end="170%">
+        <p class="map-subtitle scrolly-heading">Total meat production by country in 2023 (tonnes per year)</p>
+        <div class="viz-block">
+          <div id="world-map">
+            <div class="loading">
+              <div class="loading-spinner"></div>
+            </div>
+          </div>
+
+          <div class="legend-container">
+            <span class="legend-title">production levels</span>
+            <div class="legend-gradient">
+              <span class="legend-label">0m</span>
+              <div class="legend-bar" id="map-legend-bar"></div>
+              <span class="legend-label">100m</span>
+            </div>
+            <div class="no-data-label">
+              <div class="no-data-dot"></div>
+              <span>no data</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    <!-- Protein Consumption Trends Context -->
+    <section class="section with-divider protein-section scrolly-stage" data-scrolly="protein" data-scrolly-end="200%">
+      <div class="scrolly-heading">Protein Consumption Trends</div>
+      <div class="section-grid">
+        <div class="section-text">
+          <p class="eyebrow">Shifting consumption patterns</p>
+          <h2>Protein sources are evolving rapidly</h2>
+          <p class="body">The past decade has witnessed remarkable shifts in animal protein consumption. From fish and seafood to poultry, beef, and dairy, dietary preferences are changing across the globe, driven by economic growth, health awareness, and accessibility.</p>
+          <div class="metrics">
+            <div class="metric">
+              <div class="metric-value">7</div>
+              <div class="metric-label">Major protein sources</div>
+            </div>
+            <div class="metric">
+              <div class="metric-value">+18%</div>
+              <div class="metric-label">Avg. growth in consumption</div>
+            </div>
+          </div>
+        </div>
+        <div class="media-card">
+          <img src="images/protien.jpg" alt="Protein consumption trends">
+        </div>
+      </div>
+    </section>
+
+    <!-- Marimekko Visualization -->
+    <section class="marimekko-section scrolly-stage" data-scrolly="marimekko" data-scrolly-end="190%">
+      <div class="marimekko-heading scrolly-heading">
+        <h2 class="marimekko-title">Animal Protein Consumption Is Changing</h2>
+      </div>
+      <div class="section-text marimekko-text">
+        <p class="marimekko-subtitle">% change in protein consumption over the last decade</p>
+        <div class="info-text">
+          <span class="info-number">15</span> million people affected
+        </div>
+      </div>
+      <div class="viz-block marimekko-viz">
+        <div id="marimekko-chart">
+          <div class="loading">
+            <div class="loading-spinner" style="border-top-color: #ffd966;"></div>
+          </div>
+        </div>
+        <div class="protein-legend">
+          <span class="protein-legend-title">% change</span>
+          <div class="protein-legend-gradient">
+            <span class="protein-legend-label">decline</span>
+            <div class="protein-legend-bar"></div>
+            <span class="protein-legend-label">growth</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  <section class="section with-divider scrolly-stage" data-scrolly="bloom" data-scrolly-end="150%">
+      <div class="scrolly-heading">Agricultural Productivity</div>
+      
+      <div class="viz-block bloom-wrapper">
+        <div class="bloom-controls">
+          <div class="control-group">
+            <label class="control-label">Category</label>
+            <div class="select-wrapper">
+              <select id="animalSelect">
+                <option value="all">All Animals</option>
+                <option value="chicken">🐔 Chicken Meat</option>
+                <option value="pig">🐷 Pig Meat</option>
+                <option value="cattle">🐄 Cattle Meat</option>
+                <option value="milk">🥛 Cattle Milk</option>
+                <option value="eggs">🥚 Hen Eggs</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label">Data View</label>
+            <div class="select-wrapper">
+              <select id="viewMode">
+                <option value="production">Production Volume</option>
+                <option value="growth">Growth Rate %</option>
+              </select>
+            </div>
+          </div>
+
+          <button id="animateBtn" class="button ghost alt">🌸 Replay Bloom</button>
+        </div>
+
+        <div id="bloom-container"></div>
+
+        <div class="legend-container bloom-legend">
+          <span class="legend-title">Time Periods</span>
+          <div class="legend-grid">
+            <div class="legend-item"><span class="legend-swatch" style="background: linear-gradient(90deg, #ff6b6b, #ee5a6f);"></span>2000-05</div>
+            <div class="legend-item"><span class="legend-swatch" style="background: linear-gradient(90deg, #f4a261, #e76f51);"></span>2006-10</div>
+            <div class="legend-item"><span class="legend-swatch" style="background: linear-gradient(90deg, #ffd166, #f9c74f);"></span>2011-15</div>
+            <div class="legend-item"><span class="legend-swatch" style="background: linear-gradient(90deg, #90e0ef, #00b4d8);"></span>2016-20</div>
+            <div class="legend-item"><span class="legend-swatch" style="background: linear-gradient(90deg, #4ecdc4, #06ffa5);"></span>2021-22</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Economic impact -->
+    <section id="section-econ" class="section scrolly-stage" data-scrolly="econ" data-scrolly-end="200%">
+      <div class="scrolly-heading">Economic impact</div>
+      <div class="section-grid">
+        <div class="section-text">
+          <p class="eyebrow">Economic powerhouse</p>
+          <h2>Supply scaled with demand</h2>
+          <p class="body">FAO slaughter counts climbed from ~11B head in 2000 to nearly 17B in 2023, showing capacity growing alongside global demand.</p>
+          <div class="metrics">
+            <div class="metric">
+              <div class="metric-value" id="econ-growth">+50%</div>
+              <div class="metric-label">Growth since 2000</div>
+            </div>
+            <div class="metric">
+              <div class="metric-value" id="econ-latest">17B</div>
+              <div class="metric-label">Head slaughtered (2023)</div>
+            </div>
+          </div>
+        </div>
+        <div class="media-card">
+          <img src="images/dairy-cows.jpg" alt="Modern dairy facility with healthy cows">
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h3>Global livestock output</h3>
+            <p class="sub">Billions of animals slaughtered, 2000-2023 (FAO)</p>
+          </div>
+          <div class="pill">Line + area</div>
+        </div>
+        <svg id="chart-econ" class="viz"></svg>
+        <div class="data-row" id="econ-insights"></div>
+        <p class="note" id="note-econ"></p>
+      </div>
+    </section>
+
+    <!-- Nutrition -->
+    <section id="section-nutrition" class="section with-divider scrolly-stage" data-scrolly="nutrition" data-scrolly-end="200%">
+      <div class="scrolly-heading">Nutrition</div>
+      <div class="section-grid">
+        <div class="section-text">
+          <p class="eyebrow">Nutritional excellence</p>
+          <h2>Animal products deliver dense nutrients</h2>
+          <p class="body">Factory systems keep shelves stocked with essential micronutrients. Every kilogram of meat or dairy carries bioavailable vitamins and proteins that plant-only diets struggle to match.</p>
+          <ul class="bullet">
+            <li>Vitamin B12: 100% from animal sources</li>
+            <li>Bioavailable iron: 3x more efficient absorption</li>
+            <li>Complete proteins: all essential amino acids</li>
+            <li>Omega-3s: EPA/DHA for brain health</li>
+          </ul>
+        </div>
+        <div class="media-card">
+          <img src="images/farmer-hands.jpg" alt="Farmer holding eggs">
+        </div>
+      </div>
+      <div class="section two-col chart-row">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>Protein basket</h3>
+              <p class="sub">World per-capita meat basket, latest year (OWID)</p>
+            </div>
+            <div class="pill">Donut</div>
+          </div>
+          <div class="viz-wrap">
+            <svg id="chart-protein" class="viz"></svg>
+            <div class="legend-grid" id="legend-protein"></div>
+          </div>
+          <p class="story-caption">The donut highlights why intensive production persists: poultry, pork, and fish supply over 80% of per-capita meat protein, and factories keep those staples affordable.</p>
+          <p class="note" id="note-protein"></p>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>Protein profile</h3>
+              <p class="sub">Same basket as a radial balance</p>
+            </div>
+            <div class="pill">Radar</div>
+          </div>
+          <svg id="chart-radar" class="viz"></svg>
+          <p class="story-caption">Radar view shows balance: fish & seafood dominate, but every spoke contributes to a complete amino-acid profile that factory output stabilizes.</p>
+          <p class="note" id="note-radar"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Food security -->
+    <section id="section-protein" class="section with-divider scrolly-stage" data-scrolly="food-security" data-scrolly-end="200%">
+      <div class="scrolly-heading">Food security</div>
+      <div class="section-grid">
+        <div class="section-text">
+          <p class="eyebrow">Food security</p>
+          <h2>Protein access tracks income</h2>
+          <p class="body">Higher GDP per capita maps to higher meat access; efficient supply lowers the income needed to reach similar protein.</p>
+        </div>
+        <div class="media-card">
+          <img src="images/market.jpg" alt="Farmers market with fresh produce">
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h3>GDP vs meat access</h3>
+            <p class="sub">GDP per capita (PPP, 2020) vs meat kg per capita (2020)</p>
+          </div>
+          <div class="pill">Scatter</div>
+        </div>
+        <svg id="chart-afford" class="viz"></svg>
+        <div class="legend-scroll" id="legend-afford"></div>
+        <p class="story-caption">When incomes rise, families buy more animal protein. Factory farms lower the income threshold for that access, flattening the curve for emerging economies.</p>
+        <p class="note" id="note-afford"></p>
+      </div>
+    </section>
+
+    <!-- Employment & concentration -->
+    <section id="section-employment" class="section with-divider scrolly-stage" data-scrolly="employment" data-scrolly-end="200%">
+      <div class="scrolly-heading">Employment & concentration</div>
+      <div class="section-grid">
+        <div class="section-text">
+          <p class="eyebrow">Concentration & jobs</p>
+          <h2>A few hubs feed the world</h2>
+          <p class="body">Concentrated production stabilizes prices and creates diverse employment across the supply chain. Scale lets processors run 24/7, supporting logistics, veterinary care, and rural incomes.</p>
+          <div class="metrics">
+            <div class="metric">
+              <div class="metric-value">1B+</div>
+              <div class="metric-label">People dependent</div>
+            </div>
+            <div class="metric">
+              <div class="metric-value">600M</div>
+              <div class="metric-label">Smallholder farmers</div>
+            </div>
+          </div>
+        </div>
+        <div class="media-card">
+          <img src="images/production-facility.png" alt="Production facility" onerror="this.src='images/placeholder.jpg';">
+        </div>
+      </div>
+      <div class="section two-col chart-row">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>Top producers</h3>
+              <p class="sub">Latest year, million tonnes (FAO)</p>
+            </div>
+            <div class="pill">Bars</div>
+          </div>
+          <svg id="chart-producers" class="viz"></svg>
+          <p class="story-caption">A concentrated set of regions supplies most of the world’s meat; scale is the safety valve that keeps supermarket prices predictable.</p>
+          <p class="note" id="note-producers"></p>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>Global calorie mix</h3>
+              <p class="sub">Animal vs plant kcal, 2014-2018 (FAO)</p>
+            </div>
+            <div class="pill">Stacked area</div>
+          </div>
+          <svg id="chart-diet" class="viz"></svg>
+          <p class="story-caption">Even as plant calories dominate, animal calories hold a reliable 18% slice—factory farming makes that protein slice accessible.</p>
+          <p class="note" id="note-diet"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sustainability / capacity -->
+    <section class="section with-divider scrolly-stage" data-scrolly="sustainability" data-scrolly-end="200%">
+      <div class="scrolly-heading">Sustainability & capacity</div>
+      <div class="section-grid">
+        <div class="section-text">
+          <p class="eyebrow">Scaling capacity</p>
+          <h2>Regions march upward</h2>
+          <p class="body">All tracked regions grew slaughter volumes through 2023, showing industrial capacity expanding with demand.</p>
+        </div>
+        <div class="media-card">
+          <img src="images/sustainable-farm.jpg" alt="Sustainable farm">
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h3>Regional slaughter trends</h3>
+            <p class="sub">Billions of animals, 2000-2023 (FAO)</p>
+          </div>
+          <div class="pill">Multi-line</div>
+        </div>
+        <svg id="chart-regions" class="viz"></svg>
+        <p class="note" id="note-regions"></p>
+      </div>
+    </section>
+
+  <footer class="footer">
+    <div class="footer-left">Data Source: FAO (slaughter, diet) & OWID (consumption, GDP)</div>
+    <div class="footer-right">Developed by students of Prof. Dr. Chris Bryan</div>
+  </footer>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+  <script src="js/for.js"></script>
+</body>
+</html>

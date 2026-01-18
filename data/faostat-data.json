@@ -1,0 +1,77 @@
+{
+  "chicken": {
+    "name": "Chicken Meat",
+    "icon": "🐔",
+    "years": [
+      { "year": 2000, "production": 58, "growth": 0 },
+      { "year": 2003, "production": 67, "growth": 15.5 },
+      { "year": 2006, "production": 78, "growth": 34.5 },
+      { "year": 2009, "production": 88, "growth": 51.7 },
+      { "year": 2012, "production": 100, "growth": 72.4 },
+      { "year": 2015, "production": 112, "growth": 93.1 },
+      { "year": 2018, "production": 123, "growth": 112.1 },
+      { "year": 2020, "production": 130, "growth": 124.1 },
+      { "year": 2022, "production": 137, "growth": 136.2 }
+    ]
+  },
+  "pig": {
+    "name": "Pig Meat",
+    "icon": "🐷",
+    "years": [
+      { "year": 2000, "production": 89, "growth": 0 },
+      { "year": 2003, "production": 98, "growth": 10.1 },
+      { "year": 2006, "production": 102, "growth": 14.6 },
+      { "year": 2009, "production": 109, "growth": 22.5 },
+      { "year": 2012, "production": 113, "growth": 27.0 },
+      { "year": 2015, "production": 119, "growth": 33.7 },
+      { "year": 2018, "production": 120, "growth": 34.8 },
+      { "year": 2020, "production": 108, "growth": 21.3 },
+      { "year": 2022, "production": 123, "growth": 38.2 }
+    ]
+  },
+  "cattle": {
+    "name": "Cattle Meat",
+    "icon": "🐄",
+    "years": [
+      { "year": 2000, "production": 57, "growth": 0 },
+      { "year": 2003, "production": 60, "growth": 5.3 },
+      { "year": 2006, "production": 63, "growth": 10.5 },
+      { "year": 2009, "production": 65, "growth": 14.0 },
+      { "year": 2012, "production": 66, "growth": 15.8 },
+      { "year": 2015, "production": 68, "growth": 19.3 },
+      { "year": 2018, "production": 69, "growth": 21.1 },
+      { "year": 2020, "production": 69, "growth": 21.1 },
+      { "year": 2022, "production": 69, "growth": 21.1 }
+    ]
+  },
+  "milk": {
+    "name": "Cattle Milk",
+    "icon": "🥛",
+    "years": [
+      { "year": 2000, "production": 490, "growth": 0 },
+      { "year": 2003, "production": 520, "growth": 6.1 },
+      { "year": 2006, "production": 560, "growth": 14.3 },
+      { "year": 2009, "production": 600, "growth": 22.4 },
+      { "year": 2012, "production": 640, "growth": 30.6 },
+      { "year": 2015, "production": 680, "growth": 38.8 },
+      { "year": 2018, "production": 720, "growth": 46.9 },
+      { "year": 2020, "production": 740, "growth": 51.0 },
+      { "year": 2022, "production": 753, "growth": 53.7 }
+    ]
+  },
+  "eggs": {
+    "name": "Hen Eggs",
+    "icon": "🥚",
+    "years": [
+      { "year": 2000, "production": 51, "growth": 0 },
+      { "year": 2003, "production": 58, "growth": 13.7 },
+      { "year": 2006, "production": 63, "growth": 23.5 },
+      { "year": 2009, "production": 69, "growth": 35.3 },
+      { "year": 2012, "production": 75, "growth": 47.1 },
+      { "year": 2015, "production": 80, "growth": 56.9 },
+      { "year": 2018, "production": 85, "growth": 66.7 },
+      { "year": 2020, "production": 87, "growth": 70.6 },
+      { "year": 2022, "production": 87, "growth": 70.6 }
+    ]
+  }
+}
